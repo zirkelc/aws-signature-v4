@@ -4,8 +4,10 @@
 
 <p align="center">Sign HTTP requests to AWS with the official AWS SDK signer</p>
 <p align="center">
-  <a href="https://www.npmjs.com/package/aws-sigv4-fetch" alt="aws-sigv4-fetch"><img src="https://img.shields.io/npm/dt/aws-sigv4-fetch?label=aws-sigv4-fetch"></a> <a href="https://www.npmjs.com/package/aws-sigv4-sign" alt="aws-sigv4-sign"><img src="https://img.shields.io/npm/dt/aws-sigv4-sign?label=aws-sigv4-sign"></a> <a href="https://github.com/zirkelc/aws-signature-v4/actions/workflows/ci.yml" alt="CI"><img src="https://img.shields.io/github/actions/workflow/status/zirkelc/aws-signature-v4/ci.yml?branch=main"></a>
+  <a href="https://www.npmjs.com/package/aws-sigv4-fetch"><img src="https://img.shields.io/npm/dw/aws-sigv4-fetch?label=aws-sigv4-fetch&logo=npm&style=flat-square&labelColor=30363D&logoColor=white&color=30363D" alt="aws-sigv4-fetch weekly downloads"></a> <a href="https://www.npmjs.com/package/aws-sigv4-sign"><img src="https://img.shields.io/npm/dw/aws-sigv4-sign?label=aws-sigv4-sign&logo=npm&style=flat-square&labelColor=30363D&logoColor=white&color=30363D" alt="aws-sigv4-sign weekly downloads"></a> <a href="https://github.com/zirkelc/aws-signature-v4"><img src="https://img.shields.io/github/stars/zirkelc/aws-signature-v4?label=stars&logo=github&style=flat-square&labelColor=30363D&logoColor=white&color=30363D" alt="GitHub stars"></a> <a href="https://x.com/zirkelc"><img src="https://img.shields.io/badge/follow-@zirkelc-30363D?logo=x&style=flat-square&labelColor=30363D&logoColor=white&color=30363D" alt="Follow @zirkelc on X"></a>
 </p>
+
+<p align="center"><sub>More for AWS: <a href="https://github.com/zirkelc/amazon-s3-url">amazon-s3-url</a> · <a href="https://github.com/zirkelc/middy-store">middy-store</a></sub></p>
 
 </div>
 
